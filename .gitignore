@@ -1,0 +1,32 @@
+# ---- Python / Flask -------------------------------------------------------
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.pytest_cache/
+backend/instance/*.db
+backend/uploads/
+backend/.env
+*.pyc
+
+# ---- Flutter / Dart -------------------------------------------------------
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/build/
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+frontend/**/GeneratedPluginRegistrant.*
+*.iml
+
+# ---- ML artifacts ---------------------------------------------------------
+ml_models/damage_detection/damage_model.keras
+ml_models/fraud_detection/fraud_model.joblib
+ml_models/**/__pycache__/
+
+# ---- OS / editors ---------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

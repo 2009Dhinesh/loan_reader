@@ -1,0 +1,59 @@
+{
+  "currency": "INR",
+  "labour_rate": 0.18,
+  "tax_rate": 0.18,
+  "note": "Indicative workshop cost table for an academic prototype. Replace with your own insurer/workshop data before real use.",
+  "vehicle_multipliers": {
+    "car": 1.0,
+    "suv": 1.27,
+    "bike": 0.42,
+    "two_wheeler": 0.42,
+    "truck": 1.6,
+    "commercial": 1.45,
+    "other": 1.0
+  },
+  "categories": {
+    "scratch": {
+      "label": "Scratch / paint damage",
+      "part": "Paint and body panel",
+      "minor": [3200, 6800],
+      "moderate": [6800, 14500],
+      "severe": [14500, 28000]
+    },
+    "dent": {
+      "label": "Dent / panel deformation",
+      "part": "Body panel repair",
+      "minor": [4500, 9000],
+      "moderate": [9000, 22000],
+      "severe": [22000, 48000]
+    },
+    "broken_glass": {
+      "label": "Broken glass",
+      "part": "Glass replacement",
+      "minor": [2500, 6000],
+      "moderate": [6000, 18000],
+      "severe": [18000, 35000]
+    },
+    "bumper_damage": {
+      "label": "Bumper damage",
+      "part": "Bumper repair / replacement",
+      "minor": [2800, 6500],
+      "moderate": [6500, 16000],
+      "severe": [16000, 32000]
+    },
+    "other_damage": {
+      "label": "Other visible damage",
+      "part": "General body repair",
+      "minor": [2500, 6000],
+      "moderate": [6000, 18000],
+      "severe": [18000, 42000]
+    },
+    "no_visible_damage": {
+      "label": "No visible damage detected",
+      "part": "No repair line item",
+      "minor": [0, 0],
+      "moderate": [0, 0],
+      "severe": [0, 0]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "labels": [
+    "scratch",
+    "dent",
+    "broken_glass",
+    "bumper_damage",
+    "other_damage"
+  ],
+  "image_size": 224
+}

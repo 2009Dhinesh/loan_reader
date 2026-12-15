@@ -1,0 +1,25 @@
+# ---------------------------------------------------------------------------
+# ClaimShield AI - Backend requirements
+# Tested with Python 3.10 - 3.13. Python 3.14 works for the core API, but
+# TensorFlow does not publish wheels for 3.14 yet (damage model is optional).
+# Install:  python -m pip install -r requirements.txt
+# ---------------------------------------------------------------------------
+Flask>=3.0,<4.0
+Flask-Cors>=4.0
+Flask-SQLAlchemy>=3.1
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+cryptography>=42.0
+PyJWT>=2.8
+python-dotenv>=1.0
+Werkzeug>=3.0
+Pillow>=10.3
+numpy>=1.26
+opencv-python-headless>=4.9 ; platform_system != "Darwin"
+pytesseract>=0.3.10
+pypdf>=4.2
+scikit-learn>=1.3
+joblib>=1.4
+pytest>=8.0
+requests>=2.31
+gunicorn>=22.0 ; platform_system != "Windows"
