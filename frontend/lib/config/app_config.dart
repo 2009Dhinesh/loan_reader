@@ -8,9 +8,11 @@ class AppConfig {
   static const String tagline = 'Smarter Claims. Faster Settlements.';
   static const String version = '1.0.0';
 
-  /// Default API base URL. Works on a physical device connected with
-  /// `adb reverse tcp:5000 tcp:5000`. On an emulator use 10.0.2.2:5000.
-  static const String defaultApiBase = 'http://127.0.0.1:5000/api';
+  /// Default API base URL (deployed on Render). For local development use
+  /// [localApiBase] (physical device with `adb reverse tcp:5000 tcp:5000`)
+  /// or [emulatorApiBase], and set it from the Settings screen.
+  static const String defaultApiBase = 'https://claimshield-api-u5gc.onrender.com/api';
+  static const String localApiBase = 'http://127.0.0.1:5000/api';
   static const String emulatorApiBase = 'http://10.0.2.2:5000/api';
 
   static const Duration apiTimeout = Duration(seconds: 45);
