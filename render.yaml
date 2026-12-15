@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: claimshield-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: JWT_SECRET
+        generateValue: true
+      - key: DATABASE_URL        # paste external MySQL URL (see backend/RENDER_DEPLOY.md)
+        sync: false
+      - key: ALLOW_SQLITE_FALLBACK
+        value: "false"
+      - key: PASSWORD_RESET_DEBUG
+        value: "false"
+      - key: AI_DEMO_MODE
+        value: auto
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: SEED_DEMO
+        value: "true"

@@ -7,6 +7,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 # Tesseract (OCR) + libs needed by opencv-headless / Pillow
 RUN apt-get update && apt-get install -y --no-install-recommends \
         tesseract-ocr \
+        ca-certificates \
         libgl1 \
         libglib2.0-0 \
     && rm -rf /var/lib/apt/lists/*
@@ -18,5 +19,6 @@ RUN pip install -r requirements.txt
 
 COPY . .
 
-# Railway injects $PORT. Uploads live on a mounted volume (see RAILWAY_DEPLOY.md).
-CMD ["sh", "-c", "gunicorn run:app --bind 0.0.0.0:${PORT:-5000} --workers 2 --threads 4 --timeout 120"]
+# Render/Railway inject $PORT. start.sh optionally seeds demo data, then runs gunicorn.
+RUN sed -i 's/\r$//' start.sh && chmod +x start.sh
+CMD ["./start.sh"]
